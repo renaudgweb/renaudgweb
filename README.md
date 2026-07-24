@@ -28,7 +28,6 @@ Currently launching a new venture around **AI agent solutions for small & medium
 - **[LogIAnalyzer](https://github.com/renaudgweb/LogIAnalyzer)** — Log analyzer tool
 - **[VoxIA-cli](https://github.com/renaudgweb/VoxIA-cli)** — Transcription tool
 - **[miniservices](https://github.com/renaudgweb/miniservices)** — PHP library for the MiniPavi gateway, with examples
-- **[dump1090](https://github.com/renaudgweb/dump1090)** (fork) — Mode S decoder for RTL-SDR devices
 
 ## 🌐 Elsewhere
 
