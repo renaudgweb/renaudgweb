@@ -33,9 +33,5 @@ Currently launching a new venture around **AI agent solutions for small & medium
 
 - [Framagit](https://framagit.org/renaudgweb)
 
-## 🏆 GitHub achievements
-
-Pull Shark · Arctic Code Vault Contributor
-
 ---
 📫 Reach out if you want to talk AI agents, radio hacking, or photography.
