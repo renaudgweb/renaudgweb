@@ -25,10 +25,10 @@ Currently launching a new venture around **AI agent solutions for small & medium
 
 - **[CatPrinter](https://github.com/renaudgweb/CatPrinter)** — Driver, Telegram bot & apps for the thermal "cat printer"
 - **[CatPrinter_WebApp](https://github.com/renaudgweb/CatPrinter_WebApp)** — Web app to send text and images to the Cat Printer
-- **[sdr-install](https://github.com/renaudgweb/sdr-install)** — SDR (Software Defined Radio) installation on Linux
+- **[LogIAnalyzer](https://github.com/renaudgweb/LogIAnalyzer)** — Log analyzer tool
+- **[VoxIA-cli](https://github.com/renaudgweb/VoxIA-cli)** — Transcription tool
 - **[miniservices](https://github.com/renaudgweb/miniservices)** — PHP library for the MiniPavi gateway, with examples
 - **[dump1090](https://github.com/renaudgweb/dump1090)** (fork) — Mode S decoder for RTL-SDR devices
-- **[rpitx](https://github.com/renaudgweb/rpitx)** (fork) — RF transmitter for Raspberry Pi
 
 ## 🌐 Elsewhere
 
