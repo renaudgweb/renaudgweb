@@ -34,6 +34,9 @@ Currently launching a new venture around **AI agent solutions for small & medium
 - [Framagit](https://framagit.org/renaudgweb)
 
 ---
+
 📫 Reach out if you want to talk AI agents, radio hacking, or photography.
+
 ---
+
 <img src="https://media.esa.int/legacy/web/images/esa_multimedia/images/2021/02/galileo_satellite/23144341-1-eng-GB/Galileo_satellite.gif" alt="Galileo_satellite" width="150" />
