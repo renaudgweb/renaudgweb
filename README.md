@@ -39,4 +39,4 @@ Currently launching a new venture around **AI agent solutions for small & medium
 
 ---
 
-<img src="Galileo_satellite.gif" alt="Galileo_satellite" width="400" />
+<img src="Galileo_satellite.gif" alt="Galileo_satellite" width="600" />
