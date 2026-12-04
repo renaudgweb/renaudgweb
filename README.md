@@ -36,7 +36,3 @@ Currently launching a new venture around **AI agent solutions for small & medium
 ---
 
 📫 Reach out if you want to talk AI agents, radio hacking, or photography.
-
----
-
-<img src="Galileo_satellite.gif" alt="Galileo_satellite" width="600" />
