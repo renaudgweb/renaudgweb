@@ -26,7 +26,7 @@ Currently launching a new venture around **AI agent solutions for small & medium
 - **[CatPrinter](https://github.com/renaudgweb/CatPrinter)** — Driver, Telegram bot & apps for the thermal "cat printer"
 - **[POCSAG TX](https://github.com/renaudgweb/Pocsag_TX)** — Native Flipper Zero application for POCSAG
 - **[LogIAnalyzer](https://github.com/renaudgweb/LogIAnalyzer)** — Log analyzer tool
-- **[VoxIA](https://github.com/renaudgweb/VoxIA)** — Transcription tool
+- **[VoxIA](https://github.com/renaudgweb/VoxIA-releases)** — Transcription tool
 - **[miniservices](https://github.com/renaudgweb/miniservices)** — PHP library for the MiniPavi gateway, with examples
 
 ## 🌐 Elsewhere
